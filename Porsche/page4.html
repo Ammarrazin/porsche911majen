@@ -1,0 +1,152 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Chronological Generations - Porsche 911 | SportsWiki</title>
+    <link rel="stylesheet" href="style.css">
+    <style>
+
+        .gen-list {
+            list-style: none !important;
+            margin-top: 20px;
+        }
+        .gen-item {
+            background-color: var(--panel-bg);
+            border: 1px solid var(--border-color);
+            border-left: 4px solid var(--porsche-green);
+            padding: 16px;
+            margin-bottom: 16px;
+            border-radius: 4px;
+            box-shadow: var(--card-shadow);
+        }
+        body.dark-theme .gen-item {
+            border-left-color: var(--porsche-red);
+        }
+        .gen-item h3 {
+            color: var(--porsche-green);
+            font-size: 1.15rem;
+            margin-bottom: 6px;
+            display: flex;
+            justify-content: space-between;
+        }
+        body.dark-theme .gen-item h3 {
+            color: #ffffff;
+        }
+        .gen-date {
+            font-size: 0.85rem;
+            color: #718096;
+            font-weight: 600;
+        }
+    </style>
+</head>
+<body>
+
+    <header class="wiki-header">
+        <div class="header-branding">
+            <h1>Porsche 911</h1>
+            <span>From SportsWiki, the free automotive encyclopedia</span>
+        </div>
+        <div class="accessibility-controls">
+            <button id="btn-dec-text" title="Decrease Text Size">A-</button>
+            <button id="btn-inc-text" title="Increase Text Size">A+</button>
+            <button id="mobile-menu-toggle" class="menu-toggle">Menu</button>
+        </div>
+    </header>
+
+    <div class="wiki-container">
+        <nav class="wiki-nav" id="sidebar-nav">
+            <h3>Document Sections</h3>
+            <ul>
+                <li><a href="index.html" class="nav-item">1. Main Overview</a></li>
+                <li><a href="page2.html" class="nav-item">2. Design & Chassis</a></li>
+                <li><a href="page3.html" class="nav-item">3. Powertrain Tech</a></li>
+                <li><a href="page4.html" class="nav-item active">4. Generations</a></li>
+                <li><a href="page5.html" class="nav-item">5. Motorsport Legacy</a></li>
+                <li><a href="page6.html" class="nav-item">6. Special Editions</a></li>
+                <li><a href="page7.html" class="nav-item">7. Cultural Impact</a></li>
+                <li><a href="page8.html" class="nav-item">8. Production Data</a></li>
+            </ul>
+        </nav>
+
+
+        <div class="content-wrapper">
+            <main class="main-content">
+                <article class="wiki-article">
+                    <p class="lead-paragraph">
+                        Since its global introduction in 1963, the Porsche 911 architecture has evolved across eight major platform design generations, balancing modern structural rules while protecting its original visual dna.
+                    </p>
+
+                    <h2>The Eight Structural Eras</h2>
+                    <p>Each generation represents a distinct factory code name assigned by Porsche engineers during development. The evolution is split cleanly between historic air-cooled and modern liquid-cooled structural engineering forms:</p>
+                    
+                    <ul class="gen-list">
+                        <li class="gen-item">
+                            <h3>Classic Series / Original 911 <span class="gen-date">1963–1989</span></h3>
+                            <p>The baseline shape built around narrow bodies, initial 2.0-liter displacement blocks, and torsion bar rear systems. It culminated in the classic 3.2 Carrera and the aggressive flared-fender 930 Turbo.</p>
+                        </li>
+                        <li class="gen-item">
+                            <h3>Type 964 <span class="gen-date">1989–1994</span></h3>
+                            <p>A massive under-the-skin revamp bringing modern coil spring suspension setups, standard anti-lock brakes (ABS), power steering arrays, and the option for all-wheel drive systems.</p>
+                        </li>
+                        <li class="gen-item">
+                            <h3>Type 993 <span class="gen-date">1994–1998</span></h3>
+                            <p>Cherished as the absolute peak of the air-cooled era. It integrated a completely new multi-link aluminum rear subframe setup and a highly aerodynamic exterior panel flow.</p>
+                        </li>
+                        <li class="gen-item">
+                            <h3>Type 996 <span class="gen-date">1998–2004</span></h3>
+                            <p>The radical modern shift. The first 911 to break tradition with full liquid engine cooling and a shared layout component array alongside the Boxster, introducing the unique "fried egg" headlights.</p>
+                        </li>
+                        <li class="gen-item">
+                            <h3>Type 997 <span class="gen-date">2004–2012</span></h3>
+                            <p>A true return to visual roots, restoring the round oval headlights while stepping up precision with active damping controls (PASM) and crisp direct fuel injection options.</p>
+                        </li>
+                        <li class="gen-item">
+                            <h3>Type 991 <span class="gen-date">2012–2019</span></h3>
+                            <p>Utilized an all-new high-strength aluminum-steel hybrid monocoque frame, widening the front tracking footprint and bringing forth the world's first production 7-speed manual gearbox.</p>
+                        </li>
+                        <li class="gen-item">
+                            <h3>Type 992 <span class="gen-date">2019–Present</span></h3>
+                            <p>The widest configuration yet, featuring standardized widebody profiling across all trim options, high-resolution internal glass cockpit displays, and performance-tuned hybrid powertrains.</p>
+                        </li>
+                    </ul>
+                </article>
+            </main>
+
+            <aside class="infobox-sidebar">
+                <h2>Platform Codes</h2>
+                <div class="infobox-visual" style="overflow: hidden; display: flex; align-items: center; justify-content: center;">
+                    <img src="img/redposche.jpg" alt="Porsche 911 dynamic modern silhouette running on streets" style="width: 100%; height: 100%; object-fit: cover;">
+                </div>
+                <table class="infobox-table">
+                    <tbody>
+                        <tr>
+                            <th>Total Generations</th>
+                            <td>8 Primary Eras</td>
+                        </tr>
+                        <tr>
+                            <th>Longest Run</th>
+                            <td>Classic Series (26 Years)</td>
+                        </tr>
+                        <tr>
+                            <th>Air-Cooled Codes</th>
+                            <td>911 Classic, 964, 993</td>
+                        </tr>
+                        <tr>
+                            <th>Liquid-Cooled Codes</th>
+                            <td>996, 997, 991, 992</td>
+                        </tr>
+                        <tr>
+                            <th>Current Flagship</th>
+                            <td>Type 992.2 Facelift</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </aside>
+        </div>
+    </div>
+
+    <!-- Linking to your existing global JavaScript file -->
+    <script src="script.js"></script>
+</body>
+</html>
